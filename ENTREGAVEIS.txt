@@ -10,37 +10,52 @@ Link: https://github.com/hnunesz/Datathon-fiap
 Notebook: https://github.com/hnunesz/Datathon-fiap/blob/main/notebooks/01_data_quality_and_features.ipynb
 Tabelas: workspace.passos_magicos (bronze_pede_2022 a 2025, prata_indicadores, qualidade_dados, ouro_transicoes)
 Evidência: docs/evidencias/qualidade_dados.csv
-Captura das tabelas no Catalog: [link ou arquivo]
+Capturas da execução no Databricks:
+  https://github.com/hnunesz/Datathon-fiap/blob/main/docs/evidencias/capturas/02_pipeline_tabelas_delta.png
+  https://github.com/hnunesz/Datathon-fiap/blob/main/docs/evidencias/capturas/02_pipeline_qualidade_e_transicoes.png
+Lista de tabelas pela API: docs/evidencias/estado_databricks.json
 
 03. Experimentos MLflow
 Experimento: https://dbc-d4c9b235-c3f6.cloud.databricks.com/ml/experiments/2310852113070100
 Evidência: docs/evidencias/mlflow_runs.csv
-Captura da comparação dos runs: [link ou arquivo]
+Capturas:
+  https://github.com/hnunesz/Datathon-fiap/blob/main/docs/evidencias/capturas/03_mlflow_comparacao.png
+  https://github.com/hnunesz/Datathon-fiap/blob/main/docs/evidencias/capturas/03_mlflow_runs.png
 
 04. Modelo registrado
 Nome: workspace.passos_magicos.passos_magicos_acompanhamento
 Versão com alias champion: 3
 Assinatura: entrada inde (double), idade (double). Saída status, probabilidade, sinalizado, faixa, limiar, mensagem.
-Captura no Catalog: [link ou arquivo]
+Capturas:
+  https://github.com/hnunesz/Datathon-fiap/blob/main/docs/evidencias/capturas/04_modelo_registrado.png
+  https://github.com/hnunesz/Datathon-fiap/blob/main/docs/evidencias/capturas/04_modelo_champion.png
 
 05. Quality gate documentado
 Critérios: src/config.py (CRITERIOS_GATE)
 Resultado: docs/model_card.md e docs/evidencias/quality_gate.csv
+Captura:
+  https://github.com/hnunesz/Datathon-fiap/blob/main/docs/evidencias/capturas/05_quality_gate.png
 Decisão: v1 e v2 reprovadas, v3 aprovada com escopo de 11 anos ou mais.
 
 06. Deploy e inferência
 Endpoint: https://dbc-d4c9b235-c3f6.cloud.databricks.com/ml/endpoints/passos-magicos-acompanhamento
 Entrada e saída: docs/evidencias/inferencia.json e docs/evidencias/teste_endpoint_databricks.txt
-Captura: [link ou arquivo]
+Capturas:
+  https://github.com/hnunesz/Datathon-fiap/blob/main/docs/evidencias/capturas/06_endpoint_criado.png
+  https://github.com/hnunesz/Datathon-fiap/blob/main/docs/evidencias/capturas/06_inferencia_valida_e_invalida.png
+Estado do endpoint pela API: docs/evidencias/estado_databricks.json
 
 07. Aplicação ou cliente de consumo
 app/cliente.py (linha de comando) e app/app.py (Streamlit)
 Teste consumindo o endpoint: docs/evidencias/teste_endpoint_databricks.txt
-Captura consumindo o endpoint: [link ou arquivo]
+Captura consumindo o endpoint:
+  https://github.com/hnunesz/Datathon-fiap/blob/main/docs/evidencias/capturas/07_app_consumindo_endpoint.png
 
 08. Monitoramento e governança
 Plano: docs/monitoring_plan.md
 Execução: notebooks/04_monitoring.ipynb e docs/evidencias/monitoramento_2025.csv
+Captura:
+  https://github.com/hnunesz/Datathon-fiap/blob/main/docs/evidencias/capturas/08_monitoramento_2025.png
 
 09. Relatório técnico e apresentação
 apresentacao/passos_magicos_datathon.pptx

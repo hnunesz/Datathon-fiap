@@ -22,21 +22,21 @@ Situação em 27/12/2026. Os quatro notebooks rodaram no Databricks Free Edition
 | # | Entregável | Situação |
 |---|---|---|
 | 01 | Repositório GitHub | Pronto: https://github.com/hnunesz/Datathon-fiap |
-| 02 | Pipeline de dados | Pronto, falta captura |
-| 03 | Experimentos MLflow | Pronto, falta captura |
-| 04 | Modelo registrado | Pronto, falta captura |
+| 02 | Pipeline de dados | Pronto |
+| 03 | Experimentos MLflow | Pronto |
+| 04 | Modelo registrado | Pronto |
 | 05 | Quality gate | Pronto |
-| 06 | Deploy e inferência | Pronto, falta captura |
-| 07 | Cliente de consumo | Pronto, falta captura |
+| 06 | Deploy e inferência | Pronto |
+| 07 | Cliente de consumo | Pronto |
 | 08 | Monitoramento e governança | Pronto |
 | 09 | Apresentação | Pronta, faltam os nomes (slide 1) |
 | 10 | Vídeo de até 5 minutos | **Falta** gravar. Roteiro em `docs/roteiro_video.md` |
-| | Arquivo TXT | Faltam nomes, capturas e vídeo |
+| | Arquivo TXT | Faltam nomes e vídeo |
 
 ## O que falta, em ordem
 
 - [x] Publicar esta pasta no GitHub, sem a planilha
-- [ ] Capturar tabelas, runs, modelo, endpoint e chamada
+- [x] Capturar tabelas, runs, modelo, endpoint e chamada
 - [ ] Completar os nomes no slide 1
 - [ ] Gravar o vídeo
 - [ ] Preencher o `ENTREGAVEIS.txt` e enviar

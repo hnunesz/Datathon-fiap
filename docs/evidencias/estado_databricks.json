@@ -1,0 +1,45 @@
+{
+  "consultado_em": "2026-12-27T17:19:55+00:00",
+  "fonte": "API do Databricks",
+  "tabelas": [
+    "workspace.passos_magicos.bronze_pede_2022",
+    "workspace.passos_magicos.bronze_pede_2023",
+    "workspace.passos_magicos.bronze_pede_2024",
+    "workspace.passos_magicos.bronze_pede_2025",
+    "workspace.passos_magicos.log_monitoramento",
+    "workspace.passos_magicos.log_previsoes",
+    "workspace.passos_magicos.ouro_transicoes",
+    "workspace.passos_magicos.prata_indicadores",
+    "workspace.passos_magicos.qualidade_dados",
+    "workspace.passos_magicos.versoes_candidatas"
+  ],
+  "modelo": {
+    "nome": "workspace.passos_magicos.passos_magicos_acompanhamento",
+    "aliases": {
+      "candidata": 3,
+      "champion": 3
+    },
+    "versoes": [
+      1,
+      2,
+      3
+    ]
+  },
+  "endpoint": {
+    "nome": "passos-magicos-acompanhamento",
+    "pronto": "READY",
+    "modelo": "workspace.passos_magicos.passos_magicos_acompanhamento",
+    "versao": "3",
+    "tamanho": "Small",
+    "escala_a_zero": true
+  },
+  "execucao": {
+    "run_id": 957456733295559,
+    "tarefas": {
+      "02_train_and_evaluate": "SUCCESS",
+      "01_data_quality_and_features": "SUCCESS",
+      "03_register_and_inference": "SUCCESS",
+      "04_monitoring": "SUCCESS"
+    }
+  }
+}
