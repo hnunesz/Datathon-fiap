@@ -1,0 +1,7 @@
+sinal,valor,situacao
+psi_inde,0.1326,atencao
+psi_idade,0.0816,estavel
+psi_probabilidade,0.1622,atencao
+taxa_entradas_invalidas,0.0,estavel
+taxa_fora_do_escopo,0.3117,informativo
+variacao_taxa_sinalizados,-0.0497,estavel

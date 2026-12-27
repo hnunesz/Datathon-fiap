@@ -1,0 +1,25 @@
+criterio,obtido,regra,aprovado,politica,versao
+ganho_pr_auc_sobre_regra,0.1917,>= 0.05,True,v1_recall_geral,1
+ic95_inferior_ganho_pr_auc,0.1618,> 0.0,True,v1_recall_geral,1
+roc_auc,0.8543,>= 0.75,True,v1_recall_geral,1
+recall,0.6679,>= 0.7,False,v1_recall_geral,1
+precision,0.689,>= 0.5,True,v1_recall_geral,1
+brier_skill,0.3153,>= 0.15,True,v1_recall_geral,1
+ece_max,0.0783,<= 0.1,True,v1_recall_geral,1
+recall_minimo_segmento,0.5135,>= 0.6,False,v1_recall_geral,1
+ganho_pr_auc_sobre_regra,0.1917,>= 0.05,True,v2_recall_por_segmento,2
+ic95_inferior_ganho_pr_auc,0.1618,> 0.0,True,v2_recall_por_segmento,2
+roc_auc,0.8543,>= 0.75,True,v2_recall_por_segmento,2
+recall,0.7366,>= 0.7,True,v2_recall_por_segmento,2
+precision,0.6433,>= 0.5,True,v2_recall_por_segmento,2
+brier_skill,0.3153,>= 0.15,True,v2_recall_por_segmento,2
+ece_max,0.0783,<= 0.1,True,v2_recall_por_segmento,2
+recall_minimo_segmento,0.5541,>= 0.6,False,v2_recall_por_segmento,2
+ganho_pr_auc_sobre_regra,0.1719,>= 0.05,True,v3_escopo_11_mais,3
+ic95_inferior_ganho_pr_auc,0.1303,> 0.0,True,v3_escopo_11_mais,3
+roc_auc,0.8577,>= 0.75,True,v3_escopo_11_mais,3
+recall,0.8085,>= 0.7,True,v3_escopo_11_mais,3
+precision,0.6414,>= 0.5,True,v3_escopo_11_mais,3
+brier_skill,0.3436,>= 0.15,True,v3_escopo_11_mais,3
+ece_max,0.068,<= 0.1,True,v3_escopo_11_mais,3
+recall_minimo_segmento,0.7656,>= 0.6,True,v3_escopo_11_mais,3

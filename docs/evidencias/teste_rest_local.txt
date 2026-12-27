@@ -1,0 +1,13 @@
+Servidor REST local do MLflow. NÃO é o endpoint do Databricks.
+
+$ python app/cliente.py 5.4:12 6.8:14 8.7:16 6.0:9 15:13
+INDE 5.4, 12 anos: 93.4% | sinalizado: sim | faixa: prioridade
+INDE 6.8, 14 anos: 55.2% | sinalizado: sim | faixa: atencao
+INDE 8.7, 16 anos: 4.3% | sinalizado: nao | faixa: sem_sinal
+INDE 6.0, 9 anos: FORA_DO_ESCOPO - Modelo não validado para esta idade. Siga com a avaliação pedagógica regular.
+INDE 15.0, 13 anos: ERRO - inde: 15.0 fora da faixa 0 a 10
+Sinal de apoio à investigação pedagógica, sem valor de decisão isolada.
+
+$ POST /invocations sem a coluna obrigatória "inde"
+{"error_code": "INVALID_PARAMETER_VALUE", "message": "Failed to predict data '   idade\n0   13.0'. \nError: Failed to enforce schema of data '   idade\n0   13.0' with schema '['inde': double (required), 'idade': double (required)]'. Error: Model is missing inp
+HTTP 400

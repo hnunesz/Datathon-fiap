@@ -1,0 +1,10 @@
+run_id,run,papel,etapa,features,limiar,pr_auc_validacao,pr_auc_teste,recall_teste,hash_src,hash_dados
+b18a20bc60b949f4afb85b00f8e49606,baseline_prevalencia,baseline,comparacao,inde,0.3842,0.333,,,778ee70999a31b74,79454a79c7039873
+a39409bf376342158d1eb334831e89e8,baseline_regra_pedra,baseline,comparacao,regra_atual,0.2,0.555,,,778ee70999a31b74,79454a79c7039873
+8dc1e4c95a6a4d1db94fb35777b7faa7,logistica_inde,candidato,comparacao,inde,0.3249,0.735,,,778ee70999a31b74,79454a79c7039873
+5308b971b14a4047b645772af1e23103,logistica_indicadores,candidato,comparacao,"inde,ida,ieg,ipv,ips,iaa,mat,por,idade,anos_programa",0.2944,0.701,,,778ee70999a31b74,79454a79c7039873
+adf4041c2ebc41edb7754200391e5c15,random_forest,candidato,comparacao,"inde,ida,ieg,ipv,ips,iaa,mat,por,idade,anos_programa",0.299,0.708,,,778ee70999a31b74,79454a79c7039873
+6a48328b091d4e1e91ddc18dc2d6421d,gradient_boosting,candidato,comparacao,"inde,ida,ieg,ipv,ips,iaa,mat,por,idade,anos_programa",0.2485,0.679,,,778ee70999a31b74,79454a79c7039873
+3409686f50c740f5b6d5e3ed64046dd1,modelo_final_v1_recall_geral,candidato,final,inde,0.3249,,0.745,0.668,778ee70999a31b74,79454a79c7039873
+289a902237fd47f5a8ebe474db777751,modelo_final_v2_recall_por_segmento,candidato,final,inde,0.2709,,0.745,0.737,778ee70999a31b74,79454a79c7039873
+6c26140b94ed45a684a875c6660bc6d8,modelo_final_v3_escopo_11_mais,candidato,final,inde,0.2709,,0.766,0.809,778ee70999a31b74,79454a79c7039873

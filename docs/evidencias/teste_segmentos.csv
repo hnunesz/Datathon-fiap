@@ -1,0 +1,15 @@
+segmento,n,positivos,prevalencia,recall,precision,politica
+genero=Feminino,404,133,0.3292,0.6241,0.6336,v1_recall_geral
+genero=Masculino,337,129,0.3828,0.7132,0.748,v1_recall_geral
+faixa_idade=ate_10,240,74,0.3083,0.5135,0.717,v1_recall_geral
+faixa_idade=11_a_13,284,128,0.4507,0.6797,0.7565,v1_recall_geral
+faixa_idade=14_ou_mais,217,60,0.2765,0.8333,0.5814,v1_recall_geral
+genero=Feminino,404,133,0.3292,0.7218,0.6,v2_recall_por_segmento
+genero=Masculino,337,129,0.3828,0.7519,0.6929,v2_recall_por_segmento
+faixa_idade=ate_10,240,74,0.3083,0.5541,0.6508,v2_recall_por_segmento
+faixa_idade=11_a_13,284,128,0.4507,0.7656,0.7313,v2_recall_por_segmento
+faixa_idade=14_ou_mais,217,60,0.2765,0.9,0.5243,v2_recall_por_segmento
+genero=Feminino,279,99,0.3548,0.7778,0.5923,v3_escopo_11_mais
+genero=Masculino,222,89,0.4009,0.8427,0.7009,v3_escopo_11_mais
+faixa_idade=11_a_13,284,128,0.4507,0.7656,0.7313,v3_escopo_11_mais
+faixa_idade=14_ou_mais,217,60,0.2765,0.9,0.5243,v3_escopo_11_mais

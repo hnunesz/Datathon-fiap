@@ -1,0 +1,17 @@
+Chamadas ao endpoint passos-magicos-acompanhamento (Databricks Model Serving, versão 3), feitas de fora do Databricks em 27/12/2026.
+As duas primeiras usam app/cliente.py. As duas últimas são requisições HTTP diretas.
+
+['5.4:12', '6.8:14', '8.7:16', '6.0:9'] cod 0
+INDE 5.4, 12 anos: 93.4% | sinalizado: sim | faixa: prioridade
+INDE 6.8, 14 anos: 55.2% | sinalizado: sim | faixa: atencao
+INDE 8.7, 16 anos: 4.3% | sinalizado: nao | faixa: sem_sinal
+INDE 6.0, 9 anos: FORA_DO_ESCOPO - Modelo não validado para esta idade. Siga com a avaliação pedagógica regular.
+Sinal de apoio à investigação pedagógica, sem valor de decisão isolada.
+
+['15:13', '7.1:99'] cod 0
+INDE 15.0, 13 anos: ERRO - inde: 15.0 fora da faixa 0 a 10
+INDE 7.1, 99 anos: ERRO - idade: 99.0 fora da faixa 5 a 30
+Sinal de apoio à investigação pedagógica, sem valor de decisão isolada.
+
+{'dataframe_records': [{'idade': 13.0}]} 400 {"error_code": "BAD_REQUEST", "message": "Failed to enforce schema of data '   idade\n0   13.0' with schema '['inde': double (required), 'idade': double (required)]'. Error: Model is missing inputs ['inde'].", "sqlstate": "KAM00", "error_class": "INVALID_PARAMETER_VALUE"}
+{'dataframe_records': [{'inde': 'sete', 'idade': 13.0}]} 400 {"error_code": "BAD_REQUEST", "message": "Invalid input. Data is not compatible with model signature. Failed to convert column inde to type 'float64'. Error: 'could not convert string to float: 'sete''", "sqlstate": "KAM00", "error_class": "INVALID_PARAMETER_VALUE"}

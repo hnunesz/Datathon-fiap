@@ -1,0 +1,60 @@
+{
+  "ambiente": "databricks",
+  "modo_inferencia": "endpoint passos-magicos-acompanhamento",
+  "modelo": "workspace.passos_magicos.passos_magicos_acompanhamento",
+  "versao": "3",
+  "run_id": "6c26140b94ed45a684a875c6660bc6d8",
+  "limiar": 0.2709,
+  "entrada": [
+    {
+      "inde": 5.4,
+      "idade": 12.0
+    },
+    {
+      "inde": 6.8,
+      "idade": 14.0
+    },
+    {
+      "inde": 8.7,
+      "idade": 16.0
+    },
+    {
+      "inde": 6.0,
+      "idade": 9.0
+    }
+  ],
+  "saida": [
+    {
+      "status": "ok",
+      "probabilidade": 0.9344,
+      "sinalizado": "sim",
+      "faixa": "prioridade",
+      "limiar": 0.2709269353,
+      "mensagem": "Sinal de apoio à investigação pedagógica. Não é diagnóstico nem decisão sobre o estudante."
+    },
+    {
+      "status": "ok",
+      "probabilidade": 0.5525,
+      "sinalizado": "sim",
+      "faixa": "atencao",
+      "limiar": 0.2709269353,
+      "mensagem": "Sinal de apoio à investigação pedagógica. Não é diagnóstico nem decisão sobre o estudante."
+    },
+    {
+      "status": "ok",
+      "probabilidade": 0.0428,
+      "sinalizado": "nao",
+      "faixa": "sem_sinal",
+      "limiar": 0.2709269353,
+      "mensagem": "Sinal de apoio à investigação pedagógica. Não é diagnóstico nem decisão sobre o estudante."
+    },
+    {
+      "status": "fora_do_escopo",
+      "probabilidade": null,
+      "sinalizado": "nao_avaliado",
+      "faixa": "nao_avaliado",
+      "limiar": 0.2709269353,
+      "mensagem": "Modelo não validado para esta idade. Siga com a avaliação pedagógica regular."
+    }
+  ]
+}

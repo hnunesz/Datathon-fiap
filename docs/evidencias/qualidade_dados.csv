@@ -1,0 +1,32 @@
+verificacao,ano,valor,status,severidade,detalhe
+ra_duplicado,2022,0.0,ok,critica,RA deve ser único no ano
+tipos_numericos,2022,0.0,ok,critica,Indicadores numéricos
+fora_da_faixa_0_10,2022,0.0,ok,critica,Indicadores entre 0 e 10
+idade_implausivel,2022,0.0,ok,aviso,Idade esperada entre 5 e 30
+inde_ausente,2022,0.0,ok,aviso,Sem INDE o aluno sai da população
+iaa_ausente_ou_zero,2022,0.0453,ok,aviso,Zero tratado como ausente
+pedra_incoerente_com_inde,2022,0.0,ok,aviso,"Corte Ágata/Ametista em 7,0"
+ra_duplicado,2023,0.0,ok,critica,RA deve ser único no ano
+tipos_numericos,2023,0.0,ok,critica,Indicadores numéricos
+fora_da_faixa_0_10,2023,0.0,ok,critica,Indicadores entre 0 e 10
+idade_implausivel,2023,0.0,ok,aviso,Idade esperada entre 5 e 30
+inde_ausente,2023,0.0819,alerta,aviso,Sem INDE o aluno sai da população
+iaa_ausente_ou_zero,2023,0.2495,alerta,aviso,Zero tratado como ausente
+pedra_incoerente_com_inde,2023,0.0,ok,aviso,"Corte Ágata/Ametista em 7,0"
+ra_duplicado,2024,0.0,ok,critica,RA deve ser único no ano
+tipos_numericos,2024,0.0,ok,critica,Indicadores numéricos
+fora_da_faixa_0_10,2024,0.0,ok,critica,Indicadores entre 0 e 10
+idade_implausivel,2024,0.0,ok,aviso,Idade esperada entre 5 e 30
+inde_ausente,2024,0.0882,alerta,aviso,Sem INDE o aluno sai da população
+iaa_ausente_ou_zero,2024,0.1055,alerta,aviso,Zero tratado como ausente
+pedra_incoerente_com_inde,2024,0.0,ok,aviso,"Corte Ágata/Ametista em 7,0"
+ra_duplicado,2025,0.0,ok,critica,RA deve ser único no ano
+tipos_numericos,2025,0.0,ok,critica,Indicadores numéricos
+fora_da_faixa_0_10,2025,0.0,ok,critica,Indicadores entre 0 e 10
+idade_implausivel,2025,0.0,ok,aviso,Idade esperada entre 5 e 30
+inde_ausente,2025,0.0,ok,aviso,Sem INDE o aluno sai da população
+iaa_ausente_ou_zero,2025,0.0094,ok,aviso,Zero tratado como ausente
+pedra_incoerente_com_inde,2025,0.0,ok,aviso,"Corte Ágata/Ametista em 7,0"
+ra_coerente_com_ano_seguinte,2022,1.0,ok,aviso,Abaixo de 95% o RA foi refeito e não serve como chave
+ra_coerente_com_ano_seguinte,2023,1.0,ok,aviso,Abaixo de 95% o RA foi refeito e não serve como chave
+ra_coerente_com_ano_seguinte,2024,0.0066,alerta,aviso,Abaixo de 95% o RA foi refeito e não serve como chave

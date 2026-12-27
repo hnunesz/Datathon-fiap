@@ -1,0 +1,4 @@
+transicao,chave,alunos_com_inde,ligados,taxa_sem_resultado,prevalencia_alvo,pedra_baixa_entre_ligados,pedra_baixa_entre_nao_ligados
+2022->2023,ra,860,570,0.302,0.384,0.363,0.631
+2023->2024,ra,931,678,0.259,0.333,0.283,0.51
+2024->2025,historico_inde,1054,741,0.297,0.354,0.246,0.495
